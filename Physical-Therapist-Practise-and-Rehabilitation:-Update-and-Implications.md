@@ -27,10 +27,13 @@ Instead of using a biological or biomechanical approach, personalised therapy th
 **Our Location:**
 
 _**[Maywood Physical Therapy](https://www.maywoodpt.com/)**_
+
 119 E. Passaic Street Maywood, NJ 07607
 
 Phone / Fax : (201) 880-7787
+
 E: _**[info@maywoodpt.com](mailto:info@maywoodpt.com)**_
 
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
